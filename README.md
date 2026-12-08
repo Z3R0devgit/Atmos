@@ -1,6 +1,6 @@
-# My app
+# Atmos
 
-My app
+Atmos
 
 A JavaScript app for the BUSY Bar, generated from the BUSY JS app template.
 
