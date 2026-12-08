@@ -1,0 +1,14 @@
+{
+  "category": "clocks",
+  "short_description": "A simple clock ",
+  "description": "A simple clock with different fonts, a press on the top button for weather and another press for split view",
+  "changelog": "Easy weather using your IP approxamation (fallback is NY)",
+  "screenshots": [
+    "screenshots/front-1.png",
+    "screenshots/front-2.png",
+    "screenshots/front-3.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-3.png"
+  ]
+}
