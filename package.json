@@ -1,9 +1,9 @@
 {
-  "name": "my-app",
+  "name": "atmos",
   "private": true,
   "version": "0.1.0",
-  "description": "My app",
-  "author": "cartertaylor",
+  "description": "Atmos — a clock and weather app for the BUSY Bar",
+  "author": "Z3R0devgit",
   "type": "module",
   "scripts": {
     "typecheck": "tsc",
