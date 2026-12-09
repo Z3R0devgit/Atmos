@@ -4,6 +4,6 @@
   "name": "Atmos",
   "version": "0.1.0",
   "api_version": "27.12.0",
-  "description": "My app",
-  "author": "cartertaylor"
+  "description": "A clock and weather display for the BUSY Bar",
+  "author": "Z3R0devgit"
 }

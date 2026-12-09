@@ -1,8 +1,8 @@
 {
   "category": "clocks",
-  "short_description": "A simple clock ",
-  "description": "A simple clock with different fonts, a press on the top button for weather and another press for split view",
-  "changelog": "Easy weather using your IP approxamation (fallback is NY)",
+  "short_description": "Clock and weather for the BUSY Bar",
+  "description": "Atmos combines a clear clock with local weather, daily high and low temperatures, and five clock layouts. Search for a city by name, then use the controls to change views or switch clock styles.",
+  "changelog": "Initial public release with clock views, weather, city search, and persistent location selection.",
   "screenshots": [
     "screenshots/front-1.png",
     "screenshots/front-2.png",
